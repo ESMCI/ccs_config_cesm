@@ -1330,7 +1330,7 @@
   <model_grid alias="ne30_ne30_mt233" not_compset="_MOM">
     <grid name="atm">ne30np4</grid>
     <grid name="lnd">ne30np4</grid>
-    <grid name="ocnice">tx2_3v3</grid>
+    <grid name="ocnice">ne30np4</grid>
     <mask>tx2_3v3</mask>
   </model_grid>
 
